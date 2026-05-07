@@ -1,0 +1,44 @@
+QWidget#mainWindow {
+    background: transparent;
+    color: #222222;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+}
+
+QFrame#innerContainer {
+    background: #fbfbf9;
+    border-radius: 18px;
+    border: 1px solid #d4d2cf;
+}
+
+QFrame#sidebar {
+    background: #f3f3f1;
+    border-right: 1px solid #dfddd9;
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+QWidget#contentPage {
+    background: #fbfbf9;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+ScrollArea#pageScroll,
+QScrollArea#pageScroll {
+    background: #fbfbf9;
+    border: none;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+ScrollArea#pageScroll > QWidget > QWidget,
+QScrollArea#pageScroll > QWidget > QWidget,
+QWidget#pageInner {
+    background: #fbfbf9;
+}
+
+NavigationInterface#mainNavigation {
+    background: transparent;
+    border: none;
+}

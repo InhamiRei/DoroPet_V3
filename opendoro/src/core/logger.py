@@ -15,11 +15,11 @@ BOLD = "\033[1m"
 DIM = "\033[2m"
 
 _LEVEL_ICONS = {
-    logging.DEBUG:    "🐛",
-    logging.INFO:     "ℹ️",
-    logging.WARNING:  "⚠️",
-    logging.ERROR:    "❌",
-    logging.CRITICAL: "🔥",
+    logging.DEBUG:    "",
+    logging.INFO:     "",
+    logging.WARNING:  "",
+    logging.ERROR:    "",
+    logging.CRITICAL: "",
 }
 
 _LEVEL_NAMES = {
@@ -49,7 +49,7 @@ class ColoredConsoleFormatter(logging.Formatter):
 
         formatted = (
             f"{DIM}{time_str}{LOG_RESET} "
-            f"{level_color}{BOLD}{icon} {level_name:<7}{LOG_RESET} "
+            f"{level_color}{BOLD}{level_name:<7}{LOG_RESET} "
             f"[{module_name}] "
             f"{record.getMessage()}"
         )

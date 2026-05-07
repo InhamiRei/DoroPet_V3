@@ -29,3 +29,26 @@ __pycache__/
 *.pyo
 *.pyd
 *.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Database files
+*.db
+
+# Log files
+opendoro/log/
+opendoro/cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
